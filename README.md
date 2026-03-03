@@ -1,16 +1,26 @@
-## Hi there 👋
+```
 
-<!--
-**lucasimbalzano/lucasimbalzano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+                                                                                            
+              vOOOOOO           OOOOOO                                   
+             OOOOOOOOOOJ     OOOOOOOOOOO                                 
+             OOOOOOOOOOOOOOOOOOOOOOOOOOO                                 
+             OOOOOOOOOOOv   JOOOOOOOOOOO                                 
+            vOOOOOOOv           OOOOOOv                                  
+          >OOOOOOOO                                                      
+     OOOOOOOOOOOOO     JOOOOOv          OOOOOOOO                         
+    OOOOOOOOOOOOO     OOOOOOOOOOJ    JOOOOOOOOOOO                        
+    OOOOOOOOOOOOO    vOOOOOOOOOOOOOOOOOOOOOOOOOOO                        
+    OOOOOOOOOOOOO     OOOOOOOOOOJ    JOOOOOOOOOOO                        
+     OOOOOOOOOOOOO     JOOOOOJ          OOOOOOOO                         
+          vOOOOOOOO                                                      
+            vOOOOOOO;           OOOOOOv                                  
+             OOOOOOOOOOv;   vOOOOOOOOOOO                                 
+             OOOOOOOOOOOOOOOOOOOOOOOOOOO                                 
+             OOOOOOOOOOO     OOOOOOOOOOO                                 
+              vOOOOOO           OOOOOOv                                  
+                                                                         
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+𝕿𝖍𝖊𝖗𝖊’𝖘 𝖒𝖔𝖗𝖊 𝖏𝖔𝖞 𝖎𝖓 𝖘𝖍𝖆𝖗𝖎𝖓𝖌 𝖙𝖍𝖆𝖓 𝖎𝖓 𝖗𝖊𝖈𝖊𝖎𝖛𝖎𝖓𝖌.
+
+```
